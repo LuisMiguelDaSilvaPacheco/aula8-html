@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/froala-editor@latest/js/froala_editor.pkgd.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_editor.pkgd.min.css" rel="stylesheet" type="text/css">
+
+    <script> new FroalaEditor('textarea');</script>
+</head>
+
+<body>
+    <form action="processa.php">
+        <div class="grupo">
+            <label for="campo_nome">Nome:</label>
+            <input required value="valor padrão" id="campo_nome" name="campo_nome" type="text" placeholder="Informe um texto">
+            <br><br>
+        </div>
+
+        <div class="grupo">
+            <label for="campo_turno_m">
+                <input required type="radio" id="campo_turno_m" name="campo_turno" value="manha"> Manhã
+            </label>
+            <label for="campo_turno_t">
+                <input required type="radio" id="campo_turno_t" name="campo_turno" value="tarde"> Tarde
+            </label>
+            <label for="campo_turno_n">
+                <input required type="radio" id="campo_turno_n" name="campo_turno" value="noite"> noite
+            </label>
+        </div>
+
+        <div class="grupo">
+            <label for="campo_refeicao_c">
+                <input type="checkbox" id="campo_refeicao_c" name="campo_refeicao" value="cafe"> Café
+            </label>
+            <label for="campo_refeicao_a">
+                <input type="checkbox" id="campo_refeicao_a" name="campo_refeicao" value="tarde"> Almoço
+            </label>
+            <label for="campo_refeicao_j">
+                <input type="checkbox" id="campo_refeicao_j" name="campo_refeicao" value="noite"> Janta
+            </label>
+        </div>
+
+        <div class="grupo">
+            <label for="">cor:
+                <select name="campo_cor_favorita" id="campo_cor_favorita">
+                    <option style="background-color: red;" value="vemelho">Vermelho</option>
+                    <option style="background-color: green;" value="verde">Verde</option>
+                    <option style="background-color: yellow;" value="amarelo">Amarelo</option>
+                    <option style="background-color: blue;" value="azul">Azul</option>
+                </select>
+            </label>
+        </div>
+
+        <div class="grupo">
+            <textarea name="texto" id="texto" rows="4" cols="50"></textarea>
+        </div>
+
+        <input type="submit" value="Cadastrar dados">
+    </form>
+</body>
+
+</html>

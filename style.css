@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: sandybrown;
+    margin-left: 10px;
+}
+
+.grupo label + input, .grupo label + select {
+    display: block;
+    width: 300px;
+    padding: 5px, 15px;
+}
+
+input[type="submit"] {
+    padding: 5px 15px;
+}
+
+input label + input option:focus {
+    border: solid 2px red;
+    outline: none;
+}
+
+.grupo {
+    margin-bottom: 15px;
+}
